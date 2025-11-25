@@ -1,0 +1,21 @@
+{
+  "name": "web-service-2",
+  "version": "1.0.0",
+  "main": "app.ts",
+  "scripts": {
+    "service-2": "nodemon app.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.12.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "nodemon": "^3.1.7",
+    "ts-node": "^10.9.2",
+    "typescipt": "^1.0.0"
+  }
+}

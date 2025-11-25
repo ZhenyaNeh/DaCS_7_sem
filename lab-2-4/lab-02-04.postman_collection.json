@@ -1,0 +1,152 @@
+{
+	"info": {
+		"_postman_id": "b0258c6b-fb01-4295-b9a9-dabcfb8839af",
+		"name": "lab-02-04",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "34140775"
+	},
+	"item": [
+		{
+			"name": "central-service",
+			"item": [
+				{
+					"name": "3000/poll",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/poll",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"poll"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "3000/central-data",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/central-data",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"central-data"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "web-service",
+			"item": [
+				{
+					"name": "3001/measurements",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3001/measurements",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3001",
+							"path": [
+								"measurements"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "3002/measurements",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3002/measurements",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3002",
+							"path": [
+								"measurements"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "3001/measurements",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"channel\": \"channel-1-test\",\r\n    \"value\": 8\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3001/measurements",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3001",
+							"path": [
+								"measurements"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "3002/measurements",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"channel\": \"channel-2-test\",\r\n    \"value\": 3\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3002/measurements",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3002",
+							"path": [
+								"measurements"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

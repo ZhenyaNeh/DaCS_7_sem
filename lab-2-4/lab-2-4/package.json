@@ -1,0 +1,25 @@
+{
+  "name": "lab04-06",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "system": "start ts-node services/web-service-1/app.ts & start ts-node services/web-service-2/app.ts & start ts-node services/central-service/app.ts",
+    "server": "start ts-node services/central-service/app.ts",
+    "clients": "start ts-node services/web-service-1/app.ts & start ts-node services/web-service-2/app.ts",
+    "client1": "start ts-node services/web-service-1/app.ts",
+    "client2": "start ts-node services/web-service-2/app.ts",
+    "test": "start ts-node services/test-api/app.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.8.1",
+    "nodemon": "^3.1.7",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
